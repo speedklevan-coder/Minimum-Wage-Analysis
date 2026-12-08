@@ -14,8 +14,8 @@ The results were that restaurants in northeast Philadelphia lost 3.868 FTE worke
 ## Conclusions and Limitations
 My conclusion is that employment at New Jersey fast-food restaurants increased following the minimum wage increase in 1992 while employment at Pennsylvania restaurants decreased as New Jersey locations gained 0.467 FTE workers on average while Pennsylvania locations lost -2.283 FTE workers on average. We can also assume, but not definitively condlude, that the large difference in the change in employment between pa1 and pa2 and the overall increase in employment in New Jersey were both likely influenced by a significant number of workers in pa1 moving to New Jersey. Limitations to my analysis include: the assumption of parallel trends between the two states; the fact that our dataset does not track whether workers migrated between states following the wage increase; and our population density map is based on data collected 8 years after the wage increase.
 ## Project Resources
-- [Jupyter Notebook](insert-notebook-URL)
-- [Original Project](insert-original-project-URL)
-- [Data Source](insert-data-source-URL)
+- [Jupyter Notebook](https://github.com/speedklevan-coder/Minimum-Wage-Analysis/blob/main/ECON_3015A_Final_Project.ipynb)
+- [Original Project](https://github.com/AnthonyPuggs/CardKrueger1994Replication)
+- [Data Source](https://davidcard.berkeley.edu/data_sets/njmin.zip)
 This project was completed as part of ECON 3015A
 at California Polytechnic State University.
